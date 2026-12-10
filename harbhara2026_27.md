@@ -10,6 +10,11 @@
 | spra | 6 dec | 28 28 0(5gm/liter 1kg/350rs + saaf(250gm 250rs) + raiper(250gm 400rs) + sticker + ca  | 1000+600 labour |
 | Total |  |  | 12000 |
 
+## mistakes
+- soyabean bhanglan should be done so that less bevad at harbhra
+- after water at time of sowing give water at intervao of 10-15 days
+- after 20 days give 12 61 spray this was missed
+- after 30 days 28 28 0 and so on
 
 
 ## bhumi bor
